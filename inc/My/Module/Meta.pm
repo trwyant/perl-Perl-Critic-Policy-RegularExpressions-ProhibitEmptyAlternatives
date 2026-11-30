@@ -8,7 +8,7 @@ use warnings;
 use Carp;
 use Exporter;
 
-our $VERSION = '0.006';
+our $VERSION = '0.006_01';
 
 our @ISA = qw{ Exporter };
 
@@ -157,7 +157,7 @@ sub recommended_module_versions {
     );
 }
 
-sub release_status { 'stable' }
+sub release_status { 'testing' }
 
 sub requires {
     my ( $self, @extra ) = @_;
